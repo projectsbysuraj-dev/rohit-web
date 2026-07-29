@@ -1,0 +1,8 @@
+{
+  "appId": "com.buysell.app",
+  "appName": "BUY SELL APP",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

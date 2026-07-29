@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix: Remix: Rohit Loots",
+  "description": "Find Best Buy \u0026 Sell Applications, Daily Rewards \u0026 Bonus Claims",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
